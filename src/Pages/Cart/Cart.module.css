@@ -1,0 +1,103 @@
+.container {
+  display: flex;  /* Enables Flexbox layout */
+  justify-content: center;     
+  gap: 20px;           /* Creates 20px space between flex items */
+  margin-top: 20px;    /* Adds 20px space above the container */
+}
+
+.container img {
+  width: 100px !important;
+}
+.cart_product {
+  display: flex;
+  gap: 10px;
+}
+.btn_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn {
+  padding: 5px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #fff;
+  border: none;
+}
+
+.btn:hover{
+  background-color: var(--primary-color);
+}
+
+
+.container div:not(.subtotal){
+    height: auto !important;
+}
+.cart_container {
+  padding: 20px;              /* Adds space inside the container */
+}
+
+.cart_container h2,
+.cart_container h3 {
+  padding: 10px;              /* Adds padding inside <h2> and <h3> inside cart__container */
+}
+
+.cart_container hr {
+  margin: 10px;               /* Adds spacing above and below <hr> lines */
+}
+
+
+.subtotal {
+  padding: 20px;                         /* Inner spacing inside the box */
+  min-width: 300px;                      /* Box won’t shrink below 300px */
+  height: 80%;                           /* Takes up 80% of parent’s height */
+  display: flex;                         /* Enables flexbox layout */
+  flex-direction: column;                /* Arranges children vertically */
+  align-items: center;                   /* Centers items horizontally */
+  gap: 20px;                             /* Adds 20px spacing between children */
+  border: 1px solid rgb(193, 193, 193);  /* Light grey border */
+  background-color: rgb(242, 241, 241);  /* Light grey background */
+  border-radius: 5px;                    /* Rounded corners (5px) */
+}
+
+.subtotal a {
+  display: block;                  /* Makes it behave like a block-level button */
+  width: 100%;                     /* Full width */
+  padding: 12px 20px;              /* Comfortable padding */
+  background-color: var(--primary-color);  /* Use your theme color */
+  color: #fff;                     /* White text */
+  font-weight: bold;               /* Bold label */
+  text-align: center;              /* Center text */
+  text-decoration: none;           /* Remove underline */
+  border: none;                    /* No border */
+  border-radius: 5px;              /* Rounded corners */
+  cursor: pointer;                 /* Pointer cursor */
+  transition: background 0.2s ease, transform 0.1s ease;                        /* Sets text color to black */
+}
+
+.subtotal a:hover {
+  background: var(--primary-shade);  
+   transform: scale(1.02);       /* Darker background on hover */
+}
+
+.subtotal a:active {
+  transform: scale(0.98);                  /* Press effect */
+}
+
+.subtotal > div,
+.subtotal span {
+  display: flex;  /* Makes children sit side by side (flexbox) */
+  gap: 20px;      /* Adds 20px spacing between them */
+  font-weight: bold;
+}
+
+@media screen and (max-width: 968px) {
+  .container {
+    flex-direction: column; /* Stack items vertically */
+    order: 1;              /* Adjusts flex item order */
+  }
+}
+
